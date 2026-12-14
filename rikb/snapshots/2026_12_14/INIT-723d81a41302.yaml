@@ -1,0 +1,7 @@
+execution_id: INIT-723d81a41302
+execution_mode: bootstrap
+analysis_date: "2026-12-14T02:50:23+00:00"
+commit: 4780910f6cd0174ed4a1f43d82ef406a723d09e4
+coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
+repository: KirkAlton-Class7/fleming_friday_GCPTF
+observations: KirkAlton-Class7/fleming_friday_GCPTF contains 1 tracked paths in the analyzed source tree. The largest recognized file groups are Terraform (1 .tf files).
